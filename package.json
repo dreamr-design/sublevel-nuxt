@@ -1,0 +1,16 @@
+{
+  "name": "sublevel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sublevel Audio: a Nuxt site",
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^4.6.0"
+  }
+}
