@@ -68,7 +68,7 @@ useHead({
       <p>© {{ new Date().getFullYear() }} Sublevel Audio B.V. All sounds royalty-free.</p>
       <p class="mono">Made after dark · 51.92° N</p>
     </div>
-    <p class="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>
+    <p class="theme-credit">Free theme by <a href="https://dreamrdesign.com" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>
   </footer>
 
 
